@@ -1,0 +1,11 @@
+Flagged onboarding — review required
+
+Applicant: Pat Doe
+Company: Umbrella Holdings
+Email: pat.doe@example.com
+
+The submitted ID summary appears to be a fake document and the listed entity
+matches a name on our internal blocklist. There are strong fraudulent
+indicators. Recommendation: do not onboard pending investigation.
+
+This is a synthetic, fictional example for demo purposes only.
