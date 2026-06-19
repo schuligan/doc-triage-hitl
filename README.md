@@ -234,3 +234,7 @@ reads `ANTHROPIC_API_KEY` from the environment only.
 ## License
 
 [MIT](LICENSE) © 2026 schuligan
+
+## Origin
+
+This is a **clean-room, generic version** of tooling I build and use locally for real operational and process work. The internal originals stay private; this public version is sanitized — synthetic data only, no proprietary logic — and generalized so anyone (including me) can reuse it via [Claude Code](https://claude.com/claude-code). Built and maintained AI-assisted.
