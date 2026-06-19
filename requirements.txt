@@ -1,0 +1,10 @@
+# Core runtime
+pydantic>=2.6,<3
+rich>=13.7
+
+# Optional: enables the real LLM classifier. The tool runs fully offline in
+# deterministic MOCK mode when this is not installed or no API key is set.
+anthropic>=0.39 ; extra == "llm"
+
+# Dev / test
+pytest>=8.0
